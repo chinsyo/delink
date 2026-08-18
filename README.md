@@ -1,3 +1,5 @@
+
+
 # delink
 
 ```
@@ -6,6 +8,8 @@ Decode thunder / flashget / qqdownload link.
 ```
 
 ### 使用示例 / Get started：
+
+`python3 core.py <link>`
 
 ![gui](screenshot/gui.png)
 ![core](screenshot/core.png)
